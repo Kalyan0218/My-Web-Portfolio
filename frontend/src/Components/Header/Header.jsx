@@ -14,7 +14,7 @@ function Header() {
       </div>
 
       <nav className="options">
-        <button type="button" className="nav-link" onClick={() => scrollToSection('about')}>About me</button>
+        <button type="button" className="nav-link" onClick={() => scrollToSection('about')}>Aboutme</button>
         <button type="button" className="nav-link" onClick={() => scrollToSection('skills')}>Skills</button>
         <button type="button" className="nav-link" onClick={() => scrollToSection('portfolio')}>Portfolio</button>
 
