@@ -1,10 +1,13 @@
-import React from 'react';
+import React, { useState } from 'react';
 import './Header.css';
 
 function Header() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   const scrollToSection = (id) => {
     const section = document.getElementById(id);
     if (section) section.scrollIntoView({ behavior: 'smooth' });
+    setMenuOpen(false);
   };
 
   return (
@@ -13,8 +16,21 @@ function Header() {
         <img src="logo.png" alt="logo" />
       </div>
 
-      <nav className="options">
-        <button type="button" className="nav-link" onClick={() => scrollToSection('about')}>Aboutme</button>
+      <button
+        type="button"
+        className="menu-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded={menuOpen}
+        aria-controls="primary-navigation"
+        onClick={() => setMenuOpen((isOpen) => !isOpen)}
+      >
+        <span />
+        <span />
+        <span />
+      </button>
+
+      <nav id="primary-navigation" className={`options ${menuOpen ? 'options-open' : ''}`}>
+        <button type="button" className="nav-link" onClick={() => scrollToSection('about')}>About me</button>
         <button type="button" className="nav-link" onClick={() => scrollToSection('skills')}>Skills</button>
         <button type="button" className="nav-link" onClick={() => scrollToSection('portfolio')}>Portfolio</button>
 

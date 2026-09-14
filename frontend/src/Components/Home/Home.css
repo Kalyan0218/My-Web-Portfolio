@@ -118,3 +118,43 @@
   object-position: top center;
   display: block;
 }
+
+@media (max-width: 800px) {
+  #home { scroll-margin-top: 64px; }
+
+  .home {
+    height: auto;
+    min-height: 0;
+    flex-direction: column;
+  }
+
+  .home-dark-panel {
+    position: relative;
+    order: 1;
+    width: 100%;
+    height: min(58vw, 360px);
+    align-items: center;
+    background-color: #0d0d0d;
+  }
+
+  .home-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .home-green-panel {
+    order: 2;
+    width: 100%;
+    min-height: 360px;
+    clip-path: none;
+    padding: 44px 24px;
+  }
+
+  .home-content { max-width: 100%; }
+
+  .home-greeting, .home-name { font-size: clamp(2rem, 10vw, 2.5rem); }
+  .home-greeting { margin-bottom: 16px; }
+  .home-name { margin-bottom: 28px; }
+  .home-title { font-size: 1rem; margin-bottom: 28px; }
+}

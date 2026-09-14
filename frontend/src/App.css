@@ -6,6 +6,10 @@ body {
   margin: 0;
   font-family: Arial, sans-serif;
 }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+img { max-width: 100%; }
 .app{
   width: 100%;
   height: 100%;
@@ -252,12 +256,22 @@ body {
    text-decoration: none; 
   }
 
+.footer-link-btn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--w35);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
 
 
 
 
 .contact-container {
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -267,7 +281,7 @@ body {
 }
 
 .glass-card {
-  width: 400px;
+  width: min(400px, 100%);
   padding: 40px;
 
   background: rgba(255, 255, 255, 0.05);
@@ -360,4 +374,19 @@ body {
 .submit-btn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .section-heading { font-size: clamp(2rem, 10vw, 2.5rem); margin-bottom: 32px; }
+  .skills-section { padding: 52px 20px 44px; }
+  .skill-card { flex: 1 1 140px; padding: 10px 12px; }
+  .stats-row { grid-template-columns: 1fr; gap: 10px; margin-top: 32px; }
+  .stat-card { padding: 16px 18px; }
+  .section-divider { margin: 0 20px; }
+  .contact-section { padding: 40px 16px; }
+  .contact-container { min-height: 0; }
+  .glass-card { padding: 28px 20px; border-radius: 16px; }
+  .title { font-size: 1.1rem; letter-spacing: 0.16em; }
+  .footer { flex-direction: column; gap: 14px; padding: 22px 20px; text-align: center; }
+  .footer-links { flex-wrap: wrap; justify-content: center; gap: 14px; }
 }

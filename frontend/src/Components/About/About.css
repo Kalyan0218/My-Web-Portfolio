@@ -49,3 +49,12 @@ h3{
     margin: 0 auto
     
 }
+
+@media (max-width: 640px) {
+  .about { padding: 44px 20px; }
+  .aboutN { padding: 13px 20px; font-size: 1.25rem; letter-spacing: 0.06em; margin-bottom: 32px; }
+  .info { line-height: 1.65; }
+  .explore { font-size: 1.45rem; margin-bottom: 32px; }
+  .grid { grid-template-columns: 1fr; gap: 28px; }
+  .center { grid-column: auto; }
+}

@@ -4,7 +4,7 @@ function About({ Name,Info, Design, Maintenance, Development }) {
 
   return (
     <div id='about' className='about'>
-      <div className='aboutN' >ABOUT MYSELF</div>
+      <div className='aboutN' >ABOUT ME</div>
 
 
       <p className='info'>

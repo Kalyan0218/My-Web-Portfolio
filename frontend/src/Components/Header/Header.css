@@ -29,6 +29,25 @@
   gap: 28px;
 }
 
+.menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  margin: 4px auto;
+  background: #fff;
+}
+
 .options a {
   cursor: pointer;
   color: #ffffff;
@@ -114,4 +133,38 @@
 .contact-btn:hover {
   background: #ffffff;
   color: #0d0d0d;
+}
+
+@media (max-width: 800px) {
+  .header {
+    height: 64px;
+    padding: 0 20px;
+  }
+
+  .logo img { height: 28px; }
+
+  .menu-toggle { display: block; }
+
+  .options {
+    display: none;
+    position: absolute;
+    top: 64px;
+    right: 0;
+    left: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 18px 20px 22px;
+    background: #0d0d0d;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .options.options-open { display: flex; }
+
+  .nav-link, .cv-btn, .contact-btn {
+    justify-content: center;
+    min-height: 44px;
+    box-sizing: border-box;
+  }
 }

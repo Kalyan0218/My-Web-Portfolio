@@ -210,6 +210,13 @@
     flex-wrap: wrap;
   }
 
+  .mountains-hero { height: 150px; }
+  .section-header-box { padding: 12px 20px; font-size: 1.1rem; margin: 36px 0 0; }
+  .portfolio-description { padding: 12px 20px; font-size: 0.95rem; line-height: 1.55; }
+  .portfolio-grid { gap: 24px; padding: 36px 20px 48px; }
+  .portfolio-overlay { opacity: 1; background: rgba(0, 0, 0, 0.55); }
+  .grid-footer { padding: 0 20px 48px; }
+
  
 }
  .section-header-box {
