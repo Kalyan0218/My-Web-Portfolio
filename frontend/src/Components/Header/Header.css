@@ -18,7 +18,7 @@
 }
 
 .logo img {
-  height: 32px;
+  height: 48px;
   width: auto;
   display: block;
 }
@@ -137,11 +137,11 @@
 
 @media (max-width: 800px) {
   .header {
-    height: 64px;
+    height: 94px;
     padding: 0 20px;
   }
 
-  .logo img { height: 28px; }
+  .logo img { height: 42px; }
 
   .menu-toggle { display: block; }
 
