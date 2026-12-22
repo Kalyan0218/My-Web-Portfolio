@@ -13,7 +13,7 @@ function Header() {
   return (
     <div className="header">
       <div className="logo" onClick={() => scrollToSection('home')}>
-        <img src="logo.png" alt="logo" />
+        <img src="LogoWhite.png" alt="logo" />
       </div>
 
       <button
